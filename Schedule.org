@@ -5,7 +5,7 @@
 | Day     | Begin |   End | Lesson                                 | Episodes                              | Lecturer | Comments |
 |---------+-------+-------+----------------------------------------+---------------------------------------+----------+----------|
 | April 4 | 10:00 | 10:15 | Welcome, Icebreaker, Introduction      |                                       | N, C     |          |
-|         | 10:15 | 12:00 | Unix Shell                             | 1 - Introduction                      |          |          |
+|         | 10:15 | 12:00 | Unix Shell                             | [[https://swcarpentry.github.io/shell-novice/02-filedir/index.html][1 - Introduction]]                      |          |          |
 |         |       |       |                                        | [[https://swcarpentry.github.io/shell-novice/02-filedir/index.html][2 - Navigating Files and Dirs]]         |          | [[https://github.com/mpievolbio-scicomp/2023-04-04-MPIEvolBio/wiki/lesson_comments#2---navigation][Comments]]         |
 |         |       |       |                                        | 3 - Working with Files and Dirs       |          |          |
 |         | 12:00 | 12:30 |                                        | Break                                 |          |          |
