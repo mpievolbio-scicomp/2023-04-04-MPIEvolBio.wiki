@@ -1,0 +1,42 @@
+* Important links:
+- Our workshop webpage: [[https://mpievolbio-scicomp.github.io/2023-04-04-MPIEvolBio/][https://mpievolbio-scicomp.github.io/2023-04-04-MPIEvolBio/]]
+- Workshop github repo: [[https://github.com/mpievolbio-scicomp/2023-04-04-MPIEvolBio][https://github.com/mpievolbio-scicomp/2023-04-04-MPIEvolBio]]
+- Checklists for Instructors, Hosts, and Helpers: [[https://github.com/mpievolbio-scicomp/2023-04-04-MPIEvolBio/issues][https://github.com/mpievolbio-scicomp/2023-04-04-MPIEvolBio/issues]]
+
+* Further resources
+- Tips for organizing workshops: [[https://carpentries.org/blog/2019/10/organising-workshops/][https://carpentries.org/blog/2019/10/organising-workshops/]]
+- Organizing Workshops webpage : [[https://docs.carpentries.org/topic_folders/hosts_instructors/index.html][https://docs.carpentries.org/topic_folders/hosts_instructors/index.html]]
+- From the instructor training:  [[https://carpentries.github.io/instructor-training/21-management/index.html][https://carpentries.github.io/instructor-training/21-management/index.html]]
+
+* Preparatory Meetings
+[2023-03-06 Mon] 14:00
+
+** Important things to keep in mind
+- Target audience are novices
+- Code of conduct
+- Live coding
+- Avoid cognitive load: One concept at a time)
+- Avoid deceptive language ("simply", "just", "easy to do")
+- Interactivity: Assessment of students progress/understanding roughly every 5-10 minutes
+  - *Quizz*, poll, Q&A session
+- Go slow -> We will for sure not cover all course material!
+- Advanced learners:
+  - May help other, slower learners
+  - Don't engage in technical or nerdy discussions
+  - Have "advanced" assignments ready but don't overdo it
+- Stickers:
+  - Every student has two(?) stickers to signal "need for help / negative feedback" (yellow) and "positive feedback / ready to move on" (blue)
+
+** Helpers
+- help setting up and installing
+- answer questions during exercises
+- monitor the room to spot people who may need help
+- monitor shared notes and provide answers or ask instructor to answer
+  
+** Day schedule schema
+- Breakdown into 90' lessons with short break after 45'
+- 15' break between lessons
+- One slots in the morning, two or three in the afternoon
+- 30' lunch break
+- Switch lecturer after 90 minutes or morning/afternoon?
+
