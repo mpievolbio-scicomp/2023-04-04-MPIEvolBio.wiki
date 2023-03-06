@@ -28,29 +28,29 @@
 |         | 14:00 | 14:15 |                                        | Break                                 |          |          |
 |         | 14:15 | 15:45 |                                        | [[https://swcarpentry.github.io/git-novice/07-github/index.html][7 - Remotes]]                           |          |          |
 |         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/08-collab/index.html][8 - Collaborating]]                     |          |          |
-|         |       |       |                                        | 9 - Conflicts                         |          |          |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/09-conflict/index.html][9 - Conflicts]]                         |          |          |
 |         | 15:45 | 16:00 |                                        | Break                                 |          |          |
-|         | 16:00 | 17:30 |                                        | 10 - Open Science                     |          |          |
-|         |       |       |                                        | 11 - Licensing                        |          |          |
-|         |       |       |                                        | 12 - Citation                         |          |          |
-|         |       |       |                                        | 13 - Hosting                          |          |          |
-|         |       |       |                                        | 14 - GUIs (RStudio, Jupyter, VC, ???) |          |          |
+|         | 16:00 | 17:30 |                                        | [[https://swcarpentry.github.io/git-novice/10-open/index.html][10 - Open Science]]                     |          |          |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/11-licensing/index.html][11 - Licensing]]                        |          |          |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/12-citation/index.html][12 - Citation]]                         |          |          |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/13-hosting/index.html][13 - Hosting]]                          |          |          |
+|         |       |       |                                        | 14 - GUIs ([[https://swcarpentry.github.io/git-novice/14-supplemental-rstudio/index.html][RStudio]], Jupyter, VC, ???) |          |          |
 |         | 17:30 | 18:00 |                                        | Wrap up, discussion, follow ups       |          |          |
 |         |       |       |                                        |                                       |          |          |
 | April 6 | 10:00 | 10:15 | Welcome back, Recap Day 2, Intro Day 3 |                                       |          |          |
-|         | 10:15 | 12:00 | Plotting and Programming in Python     | 1 - Running and Quitting              |          |          |
-|         |       |       |                                        | 2 - Variables and Assignment          |          |          |
-|         |       |       |                                        | 3 - Data Types and Type Conversion    |          |          |
-|         |       |       |                                        | 4 - Built-In functions                |          |          |
+|         | 10:15 | 12:00 | Plotting and Programming in Python     | [[http://swcarpentry.github.io/python-novice-gapminder/01-run-quit/index.html][1 - Running and Quitting]]              |          |          |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/02-variables/index.html][2 - Variables and Assignment]]          |          |          |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/03-types-conversion/index.html][3 - Data Types and Type Conversion]]    |          |          |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/04-built-in/index.html][4 - Built-In functions]]                |          |          |
 |         | 12:00 | 12:30 |                                        | Break                                 |          |          |
-|         | 12:30 | 14:00 |                                        | 5 - Libraries                         |          |          |
-|         |       |       |                                        | 6 - Reading tabular data              |          |          |
-|         |       |       |                                        | 7 - Pandas DataFrames                 |          |          |
+|         | 12:30 | 14:00 |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/06-libraries/index.html][5 - Libraries]]                         |          |          |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/07-reading-tabular/index.html][6 - Reading tabular data]]              |          |          |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/08-data-frames/index.html][7 - Pandas DataFrames]]                 |          |          |
 |         | 14:00 | 14:15 |                                        | Break                                 |          |          |
-|         | 14:15 | 15:45 |                                        | 8 - Plotting                          |          |          |
+|         | 14:15 | 15:45 |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/09-plotting/index.html][8 - Plotting]]                          |          |          |
 |         | 15:45 | 16:00 |                                        | Break                                 |          |          |
-|         | 16:00 | 17:30 |                                        | 9 - Lists                             |          |          |
-|         |       |       |                                        | 10 - For loops                        |          |          |
-|         |       |       |                                        | 11 - Conditionals                     |          |          |
-|         |       |       |                                        | 12 - Writing your own functions       |          |          |
+|         | 16:00 | 17:30 |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/11-lists/index.html][9 - Lists]]                             |          |          |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/12-for-loops/index.html][10 - For loops]]                        |          |          |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/13-conditionals/index.html][11 - Conditionals]]                     |          |          |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/16-writing-functions/index.html][12 - Writing your own functions]]       |          |          |
 |         | 17:30 | 18:00 |                                        | Wrap up, discussion, feedback         |          |          |
