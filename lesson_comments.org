@@ -1,0 +1,5 @@
+* Comments on lessons
+** Unix Shell
+*** 2 - Navigation
+- Maybe relative vs. absolute paths are introduced quite late
+- I don't like the filenaming in the relative path resolution assignment: It's a naming based version control scheme and goes against the reasoing pro git VC in the next lesson
