@@ -1,0 +1,56 @@
+
+
+* Schedule
+
+| Day     | Begin |   End | Lesson                                 | Episodes                              | Lecturer | Comments |
+|---------+-------+-------+----------------------------------------+---------------------------------------+----------+----------|
+| April 4 | 10:00 | 10:15 | Welcome, Icebreaker, Introduction      |                                       | N, C     |          |
+|         | 10:15 | 12:00 | Unix Shell                             | 1 - Introduction                      |          |          |
+|         |       |       |                                        | 2 - Navigating Files and Dirs         |          |          |
+|         |       |       |                                        | 3 - Working with Files and Dirs       |          |          |
+|         | 12:00 | 12:30 |                                        | Break                                 |          |          |
+|         | 12:30 | 14:00 |                                        | 4 - Pipes and Filters                 |          |          |
+|         |       |       |                                        | 5 - Loops                             |          |          |
+|         | 14:00 | 14:15 |                                        | Break                                 |          |          |
+|         | 14:15 | 15:45 |                                        | 6 - Shell Scripts                     |          |          |
+|         |       |       |                                        | 7 - Finding Things                    |          |          |
+|         | 16:00 | 16:30 |                                        | Wrap up, discussion, follow ups       |          |          |
+|         |       |       |                                        |                                       |          |          |
+| April 5 | 10:00 | 10:15 | Welcome back, Recap Day 1, Intro Day 2 |                                       |          |          |
+|         | 10:15 | 12:00 | VC with Git                            | 1 - Automated Version Control         |          |          |
+|         |       |       |                                        | 2 - Setting up Git                    |          |          |
+|         |       |       |                                        | 3 - Creating a Repository             |          |          |
+|         |       |       |                                        | (4 - Tracking Changes)                |          |          |
+|         | 12:00 | 12:30 |                                        | Break                                 |          |          |
+|         | 12:30 | 14:00 |                                        | (4 - Tracking Changes)                |          |          |
+|         |       |       |                                        | 5 - Exploring History                 |          |          |
+|         |       |       |                                        | 6 - Ignoring Things                   |          |          |
+|         | 14:00 | 14:15 |                                        | Break                                 |          |          |
+|         | 14:15 | 15:45 |                                        | 7 - Remotes                           |          |          |
+|         |       |       |                                        | 8 - Collaborating                     |          |          |
+|         |       |       |                                        | 9 - Conflicts                         |          |          |
+|         | 15:45 | 16:00 |                                        | Break                                 |          |          |
+|         | 16:00 | 17:30 |                                        | 10 - Open Science                     |          |          |
+|         |       |       |                                        | 11 - Licensing                        |          |          |
+|         |       |       |                                        | 12 - Citation                         |          |          |
+|         |       |       |                                        | 13 - Hosting                          |          |          |
+|         |       |       |                                        | 14 - GUIs (RStudio, Jupyter, VC, ???) |          |          |
+|         | 17:30 | 18:00 |                                        | Wrap up, discussion, follow ups       |          |          |
+|         |       |       |                                        |                                       |          |          |
+| April 6 | 10:00 | 10:15 | Welcome back, Recap Day 2, Intro Day 3 |                                       |          |          |
+|         | 10:15 | 12:00 | Plotting and Programming in Python     | 1 - Running and Quitting              |          |          |
+|         |       |       |                                        | 2 - Variables and Assignment          |          |          |
+|         |       |       |                                        | 3 - Data Types and Type Conversion    |          |          |
+|         |       |       |                                        | 4 - Built-In functions                |          |          |
+|         | 12:00 | 12:30 |                                        | Break                                 |          |          |
+|         | 12:30 | 14:00 |                                        | 5 - Libraries                         |          |          |
+|         |       |       |                                        | 6 - Reading tabular data              |          |          |
+|         |       |       |                                        | 7 - Pandas DataFrames                 |          |          |
+|         | 14:00 | 14:15 |                                        | Break                                 |          |          |
+|         | 14:15 | 15:45 |                                        | 8 - Plotting                          |          |          |
+|         | 15:45 | 16:00 |                                        | Break                                 |          |          |
+|         | 16:00 | 17:30 |                                        | 9 - Lists                             |          |          |
+|         |       |       |                                        | 10 - For loops                        |          |          |
+|         |       |       |                                        | 11 - Conditionals                     |          |          |
+|         |       |       |                                        | 12 - Writing your own functions       |          |          |
+|         | 17:30 | 18:00 |                                        | Wrap up, discussion, feedback         |          |          |
