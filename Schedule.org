@@ -6,28 +6,28 @@
 |---------+-------+-------+----------------------------------------+---------------------------------------+----------+----------|
 | April 4 | 10:00 | 10:15 | Welcome, Icebreaker, Introduction      |                                       | N, C     |          |
 |         | 10:15 | 12:00 | Unix Shell                             | [[https://swcarpentry.github.io/shell-novice/02-filedir/index.html][1 - Introduction]]                      |          |          |
-|         |       |       |                                        | [[https://swcarpentry.github.io/shell-novice/02-filedir/index.html][2 - Navigating Files and Dirs]]         |          | [[https://github.com/mpievolbio-scicomp/2023-04-04-MPIEvolBio/wiki/lesson_comments#2---navigation][Comments]]         |
-|         |       |       |                                        | 3 - Working with Files and Dirs       |          |          |
+|         |       |       |                                        | [[https://swcarpentry.github.io/shell-novice/02-filedir/index.html][2 - Navigating Files and Dirs]]         |          | [[https://github.com/mpievolbio-scicomp/2023-04-04-MPIEvolBio/wiki/lesson_comments#2---navigation][Comments]] |
+|         |       |       |                                        | [[https://swcarpentry.github.io/shell-novice/03-create/index.html][3 - Working with Files and Dirs]]       |          |          |
 |         | 12:00 | 12:30 |                                        | Break                                 |          |          |
-|         | 12:30 | 14:00 |                                        | 4 - Pipes and Filters                 |          |          |
-|         |       |       |                                        | 5 - Loops                             |          |          |
+|         | 12:30 | 14:00 |                                        | [[https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html][4 - Pipes and Filters]]                 |          |          |
+|         |       |       |                                        | [[https://swcarpentry.github.io/shell-novice/05-loop/index.html][5 - Loops]]                             |          |          |
 |         | 14:00 | 14:15 |                                        | Break                                 |          |          |
-|         | 14:15 | 15:45 |                                        | 6 - Shell Scripts                     |          |          |
-|         |       |       |                                        | 7 - Finding Things                    |          |          |
+|         | 14:15 | 15:45 |                                        | [[https://swcarpentry.github.io/shell-novice/06-script/index.html][6 - Shell Scripts]]                     |          |          |
+|         |       |       |                                        | [[https://swcarpentry.github.io/shell-novice/07-find/index.html][7 - Finding Things]]                    |          |          |
 |         | 16:00 | 16:30 |                                        | Wrap up, discussion, follow ups       |          |          |
 |         |       |       |                                        |                                       |          |          |
 | April 5 | 10:00 | 10:15 | Welcome back, Recap Day 1, Intro Day 2 |                                       |          |          |
-|         | 10:15 | 12:00 | VC with Git                            | 1 - Automated Version Control         |          |          |
-|         |       |       |                                        | 2 - Setting up Git                    |          |          |
-|         |       |       |                                        | 3 - Creating a Repository             |          |          |
-|         |       |       |                                        | (4 - Tracking Changes)                |          |          |
+|         | 10:15 | 12:00 | VC with Git                            | [[https://swcarpentry.github.io/git-novice/01-basics/index.html][1 - Automated Version Control]]         |          |          |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/02-setup/index.html][2 - Setting up Git]]                    |          |          |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/03-create/index.html][3 - Creating a Repository]]             |          |          |
+|         |       |       |                                        | ([[https://swcarpentry.github.io/git-novice/04-changes/index.html][4 - Tracking Changes]])                |          |          |
 |         | 12:00 | 12:30 |                                        | Break                                 |          |          |
-|         | 12:30 | 14:00 |                                        | (4 - Tracking Changes)                |          |          |
-|         |       |       |                                        | 5 - Exploring History                 |          |          |
-|         |       |       |                                        | 6 - Ignoring Things                   |          |          |
+|         | 12:30 | 14:00 |                                        | ([[https://swcarpentry.github.io/git-novice/04-changes/index.html][4 - Tracking Changes]])                |          |          |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/05-history/index.html][5 - Exploring History]]                 |          |          |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/06-ignore/index.html][6 - Ignoring Things]]                   |          |          |
 |         | 14:00 | 14:15 |                                        | Break                                 |          |          |
-|         | 14:15 | 15:45 |                                        | 7 - Remotes                           |          |          |
-|         |       |       |                                        | 8 - Collaborating                     |          |          |
+|         | 14:15 | 15:45 |                                        | [[https://swcarpentry.github.io/git-novice/07-github/index.html][7 - Remotes]]                           |          |          |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/08-collab/index.html][8 - Collaborating]]                     |          |          |
 |         |       |       |                                        | 9 - Conflicts                         |          |          |
 |         | 15:45 | 16:00 |                                        | Break                                 |          |          |
 |         | 16:00 | 17:30 |                                        | 10 - Open Science                     |          |          |
