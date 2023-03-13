@@ -2,4 +2,9 @@
 ** Unix Shell
 *** 2 - Navigation
 - Maybe relative vs. absolute paths are introduced quite late
-- I don't like the filenaming in the relative path resolution assignment: It's a naming based version control scheme and goes against the reasoing pro git VC in the next lesson
+- I don't like the filenaming in the relative path resolution assignment: It's a naming based version control scheme and goes against the reasoing pro git VC in the next lesson (NG approves this comment 👍🏻)
+- The hidden file section is a bit of a miss for me. They could have included a hidden file
+
+*** 3 - Working With Files and Directories
+
+- The nested subdirectories are in the same example which demonstrates that one can create multiple directories with `mkdir`. I think it's slightly confusing.
