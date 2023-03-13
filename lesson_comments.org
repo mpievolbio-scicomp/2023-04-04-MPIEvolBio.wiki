@@ -8,3 +8,6 @@
 *** 3 - Working With Files and Directories
 
 - The nested subdirectories are in the same example which demonstrates that one can create multiple directories with `mkdir`. I think it's slightly confusing.
+
+- `rm` is used before it's explained (not a big issue just commenting 🤷🏻 )
+- in order to move back to the `writing` directory from the directory `thesis` the suggest running: `cd ~/Desktop/shell-lesson-data/exercise-data/writing`. No harm in saying that one could also run `cd ..`
