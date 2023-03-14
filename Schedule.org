@@ -2,55 +2,55 @@
 
 * Schedule
 
-| Day     | Begin |   End | Lesson                                 | Episodes                              | Lecturer | Comments |
-|---------+-------+-------+----------------------------------------+---------------------------------------+----------+----------|
-| April 4 | 10:00 | 10:15 | Welcome, Icebreaker, Introduction      |                                       | All      |          |
-|         | 10:15 | 12:00 | Unix Shell                             | [[https://swcarpentry.github.io/shell-novice/02-filedir/index.html][1 - Introduction]]                      | C        |          |
-|         |       |       |                                        | [[https://swcarpentry.github.io/shell-novice/02-filedir/index.html][2 - Navigating Files and Dirs]]         |          | [[https://github.com/mpievolbio-scicomp/2023-04-04-MPIEvolBio/wiki/lesson_comments#2---navigation][Comments]] |
-|         |       |       |                                        | [[https://swcarpentry.github.io/shell-novice/03-create/index.html][3 - Working with Files and Dirs]]       |          |          |
-|         | 12:00 | 12:30 |                                        | Break                                 |          |          |
-|         | 12:30 | 14:00 |                                        | [[https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html][4 - Pipes and Filters]]                 | N        |          |
-|         |       |       |                                        | [[https://swcarpentry.github.io/shell-novice/05-loop/index.html][5 - Loops]]                             |          |          |
-|         | 14:00 | 14:15 |                                        | Break                                 |          |          |
-|         | 14:15 | 15:45 |                                        | [[https://swcarpentry.github.io/shell-novice/06-script/index.html][6 - Shell Scripts]]                     | C        |          |
-|         |       |       |                                        | [[https://swcarpentry.github.io/shell-novice/07-find/index.html][7 - Finding Things]]                    |          |          |
-|         | 16:00 | 16:30 |                                        | Wrap up, discussion, follow ups       | All      |          |
-|         |       |       |                                        |                                       |          |          |
-| April 5 | 10:00 | 10:15 | Welcome back, Recap Day 1, Intro Day 2 |                                       |          |          |
-|         | 10:15 | 12:00 | VC with Git                            | [[https://swcarpentry.github.io/git-novice/01-basics/index.html][1 - Automated Version Control]]         | N        |          |
-|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/02-setup/index.html][2 - Setting up Git]]                    |          |          |
-|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/03-create/index.html][3 - Creating a Repository]]             |          |          |
-|         |       |       |                                        | ([[https://swcarpentry.github.io/git-novice/04-changes/index.html][4 - Tracking Changes]])                |          |          |
-|         | 12:00 | 12:30 |                                        | Break                                 |          |          |
-|         | 12:30 | 14:00 |                                        | ([[https://swcarpentry.github.io/git-novice/04-changes/index.html][4 - Tracking Changes]])                | C        |          |
-|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/05-history/index.html][5 - Exploring History]]                 |          |          |
-|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/06-ignore/index.html][6 - Ignoring Things]]                   |          |          |
-|         | 14:00 | 14:15 |                                        | Break                                 |          |          |
-|         | 14:15 | 15:45 |                                        | [[https://swcarpentry.github.io/git-novice/07-github/index.html][7 - Remotes]]                           | N        |          |
-|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/08-collab/index.html][8 - Collaborating]]                     |          |          |
-|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/09-conflict/index.html][9 - Conflicts]]                         |          |          |
-|         | 15:45 | 16:00 |                                        | Break                                 |          |          |
-|         | 16:00 | 17:30 |                                        | [[https://swcarpentry.github.io/git-novice/10-open/index.html][10 - Open Science]]                     | C        |          |
-|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/11-licensing/index.html][11 - Licensing]]                        |          |          |
-|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/12-citation/index.html][12 - Citation]]                         |          |          |
-|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/13-hosting/index.html][13 - Hosting]]                          |          |          |
-|         |       |       |                                        | 14 - GUIs ([[https://swcarpentry.github.io/git-novice/14-supplemental-rstudio/index.html][RStudio]], Jupyter, VC, ???) |          |          |
-|         | 17:30 | 18:00 |                                        | Wrap up, discussion, follow ups       | All      |          |
-|         |       |       |                                        |                                       |          |          |
-| April 6 | 10:00 | 10:15 | Welcome back, Recap Day 2, Intro Day 3 |                                       |          |          |
-|         | 10:15 | 12:00 | Plotting and Programming in Python     | [[http://swcarpentry.github.io/python-novice-gapminder/01-run-quit/index.html][1 - Running and Quitting]]              | N        |          |
-|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/02-variables/index.html][2 - Variables and Assignment]]          |          |          |
-|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/03-types-conversion/index.html][3 - Data Types and Type Conversion]]    |          |          |
-|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/04-built-in/index.html][4 - Built-In functions]]                |          |          |
-|         | 12:00 | 12:30 |                                        | Break                                 |          |          |
-|         | 12:30 | 14:00 |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/06-libraries/index.html][5 - Libraries]]                         | C        |          |
-|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/07-reading-tabular/index.html][6 - Reading tabular data]]              |          |          |
-|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/08-data-frames/index.html][7 - Pandas DataFrames]]                 |          |          |
-|         | 14:00 | 14:15 |                                        | Break                                 |          |          |
-|         | 14:15 | 15:45 |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/09-plotting/index.html][8 - Plotting]]                          | N        |          |
-|         | 15:45 | 16:00 |                                        | Break                                 |          |          |
-|         | 16:00 | 17:30 |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/11-lists/index.html][9 - Lists]]                             | C        |          |
-|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/12-for-loops/index.html][10 - For loops]]                        |          |          |
-|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/13-conditionals/index.html][11 - Conditionals]]                     |          |          |
-|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/16-writing-functions/index.html][12 - Writing your own functions]]       |          |          |
-|         | 17:30 | 18:00 |                                        | Wrap up, discussion, feedback         | All      |          |
+| Day     | Begin |   End | Lesson                                 | Episodes                              | Lecturer |
+|---------+-------+-------+----------------------------------------+---------------------------------------+----------|
+| April 4 | 10:00 | 10:15 | Welcome, Icebreaker, Introduction      |                                       | All      |
+|         | 10:15 | 12:00 | Unix Shell                             | [[https://swcarpentry.github.io/shell-novice/02-filedir/index.html][1 - Introduction]]                      | Carsten  |
+|         |       |       |                                        | [[https://swcarpentry.github.io/shell-novice/02-filedir/index.html][2 - Navigating Files and Dirs]]         | Carsten  |
+|         |       |       |                                        | [[https://swcarpentry.github.io/shell-novice/03-create/index.html][3 - Working with Files and Dirs]]       | Carsten  |
+|         | 12:00 | 12:30 |                                        | Break                                 |          |
+|         | 12:30 | 14:00 |                                        | [[https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html][4 - Pipes and Filters]]                 | Nikoleta |
+|         |       |       |                                        | [[https://swcarpentry.github.io/shell-novice/05-loop/index.html][5 - Loops]]                             | Nikoleta |
+|         | 14:00 | 14:15 |                                        | Break                                 |          |
+|         | 14:15 | 15:45 |                                        | [[https://swcarpentry.github.io/shell-novice/06-script/index.html][6 - Shell Scripts]]                     | Carsten  |
+|         |       |       |                                        | [[https://swcarpentry.github.io/shell-novice/07-find/index.html][7 - Finding Things]]                    | Carsten  |
+|         | 16:00 | 16:30 |                                        | Wrap up, discussion, follow ups       | All      |
+|         |       |       |                                        |                                       |          |
+| April 5 | 10:00 | 10:15 | Welcome back, Recap Day 1, Intro Day 2 |                                       |          |
+|         | 10:15 | 12:00 | VC with Git                            | [[https://swcarpentry.github.io/git-novice/01-basics/index.html][1 - Automated Version Control]]         | Nikoleta |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/02-setup/index.html][2 - Setting up Git]]                    | Nikoleta |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/03-create/index.html][3 - Creating a Repository]]             | Nikoleta |
+|         |       |       |                                        | ([[https://swcarpentry.github.io/git-novice/04-changes/index.html][4 - Tracking Changes]])                | Nikoleta |
+|         | 12:00 | 12:30 |                                        | Break                                 |          |
+|         | 12:30 | 14:00 |                                        | ([[https://swcarpentry.github.io/git-novice/04-changes/index.html][4 - Tracking Changes]])                | Carsten  |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/05-history/index.html][5 - Exploring History]]                 | Carsten  |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/06-ignore/index.html][6 - Ignoring Things]]                   | Carsten  |
+|         | 14:00 | 14:15 |                                        | Break                                 |          |
+|         | 14:15 | 15:45 |                                        | [[https://swcarpentry.github.io/git-novice/07-github/index.html][7 - Remotes]]                           | Nikoleta |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/08-collab/index.html][8 - Collaborating]]                     | Nikoleta |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/09-conflict/index.html][9 - Conflicts]]                         | Nikoleta |
+|         | 15:45 | 16:00 |                                        | Break                                 |          |
+|         | 16:00 | 17:30 |                                        | [[https://swcarpentry.github.io/git-novice/10-open/index.html][10 - Open Science]]                     | Carsten  |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/11-licensing/index.html][11 - Licensing]]                        | Carsten  |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/12-citation/index.html][12 - Citation]]                         | Carsten  |
+|         |       |       |                                        | [[https://swcarpentry.github.io/git-novice/13-hosting/index.html][13 - Hosting]]                          | Carsten  |
+|         |       |       |                                        | 14 - GUIs ([[https://swcarpentry.github.io/git-novice/14-supplemental-rstudio/index.html][RStudio]], Jupyter, VC, ???) |          |
+|         | 17:30 | 18:00 |                                        | Wrap up, discussion, follow ups       | All      |
+|         |       |       |                                        |                                       |          |
+| April 6 | 10:00 | 10:15 | Welcome back, Recap Day 2, Intro Day 3 |                                       |          |
+|         | 10:15 | 12:00 | Plotting and Programming in Python     | [[http://swcarpentry.github.io/python-novice-gapminder/01-run-quit/index.html][1 - Running and Quitting]]              | Carsten  |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/02-variables/index.html][2 - Variables and Assignment]]          | Carsten  |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/03-types-conversion/index.html][3 - Data Types and Type Conversion]]    | Carsten  |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/04-built-in/index.html][4 - Built-In functions]]                | Carsten  |
+|         | 12:00 | 12:30 |                                        | Break                                 |          |
+|         | 12:30 | 14:00 |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/06-libraries/index.html][5 - Libraries]]                         | Nikoleta |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/07-reading-tabular/index.html][6 - Reading tabular data]]              | Nikoleta |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/08-data-frames/index.html][7 - Pandas DataFrames]]                 | Nikoleta |
+|         | 14:00 | 14:15 |                                        | Break                                 |          |
+|         | 14:15 | 15:45 |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/09-plotting/index.html][8 - Plotting]]                          | Carsten  |
+|         | 15:45 | 16:00 |                                        | Break                                 |          |
+|         | 16:00 | 17:30 |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/11-lists/index.html][9 - Lists]]                             | Nikoleta |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/12-for-loops/index.html][10 - For loops]]                        | Nikoleta |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/13-conditionals/index.html][11 - Conditionals]]                     | Nikoleta |
+|         |       |       |                                        | [[http://swcarpentry.github.io/python-novice-gapminder/16-writing-functions/index.html][12 - Writing your own functions]]       | Nikoleta |
+|         | 17:30 | 18:00 |                                        | Wrap up, discussion, feedback         | All      |
